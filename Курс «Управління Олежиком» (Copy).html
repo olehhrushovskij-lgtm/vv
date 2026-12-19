@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Курс «Управління Олежиком» (Copy)</title>
+<meta name="claude:search" content="Жартівливий сайт-подарунок: інтерактивний онлайн-курс «Управління Олежиком» з п’яти модулів, міні-тестами, фінальним іспитом і святковим сертифікатом. Бузково-рожевий дизайн, гумор для пари. Схожий на сторінку платформи з онлайн-курсами.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Nunito:wght@400;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1edfb;--card:#fff;--ink:#241a4a;--mut:#6b6290;--acc:#ff4f84;--soft:#ffe0ea;--ok:#1f9d64;--bad:#d2434f;--line:#dcd4f2;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17122b;--card:#231c40;--ink:#f1ecff;--mut:#a79fcf;--acc:#ff6f9c;--soft:#4a2442;--ok:#4cd694;--bad:#ff7d86;--line:#3a3160;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17122b;--card:#231c40;--ink:#f1ecff;--mut:#a79fcf;--acc:#ff6f9c;--soft:#4a2442;--ok:#4cd694;--bad:#ff7d86;--line:#3a3160;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:620px;margin:0 auto;padding:18px 18px 40px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.brand{font:700 14px/1.2 Unbounded,Nunito,sans-serif;white-space:nowrap}
+.pb{flex:1;height:10px;background:var(--line);border-radius:9px;overflow:hidden}
+.pb i{display:block;height:100%;width:0;background:var(--acc);border-radius:9px;transition:width .5s}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:24px 22px}
+.c{text-align:center}
+.big{font-size:56px;line-height:1.1}
+h1,h2{font-family:Unbounded,Nunito,sans-serif;line-height:1.25;margin:.4em 0}
+h1{font-size:25px}h2{font-size:20px}h3{font-size:18px;margin:1.2em 0 .6em}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);font-weight:800;font-size:14px;padding:3px 12px;border-radius:99px}
+p{margin:.6em 0}
+.btn,.opt{font:inherit;cursor:pointer}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:14px;padding:13px 24px;font-weight:800;margin-top:16px}
+.btn[hidden]{display:none}
+.btn:hover{filter:brightness(1.08)}
+.opt{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.fb{min-height:1.6em;font-weight:700;margin-top:6px}.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+input{font:inherit;width:100%;max-width:320px;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:center;margin-top:8px}
+input:focus,.btn:focus-visible,.opt:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.cert{margin-top:6px;padding:26px 18px;text-align:center;color:#3a2a14;background:#fffaf0;border:3px double #c39a3e;outline:2px solid #c39a3e;outline-offset:-12px;border-radius:6px;box-shadow:0 14px 40px rgba(60,30,90,.25)}
+.cert .k{font:700 13px/1.3 Unbounded,sans-serif;color:#9a7421;letter-spacing:.08em}
+.cert h2{font-size:21px;margin:.3em 0;color:#2a1c0a}
+.nm{font:italic 600 34px/1.2 'Playfair Display',Georgia,serif;color:#b3234f;margin:.3em 0;border-bottom:2px solid #c39a3e;display:inline-block;padding:0 14px 4px;word-break:break-word}
+.cert p{margin:.5em 0;font-size:16px}
+.seal{width:64px;height:64px;border-radius:50%;margin:10px auto;background:radial-gradient(#ffd87a,#c39a3e);display:grid;place-items:center;font-size:32px;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.sig{display:flex;justify-content:space-between;gap:12px;margin-top:20px;font-size:14px}
+.sig span{flex:1;border-top:1px solid #8a6a2a;padding-top:4px}
+.ps{margin-top:18px;padding:14px 16px;background:var(--soft);border-radius:14px;text-align:center;font-weight:700}
+.fall{position:fixed;top:-30px;font-size:26px;pointer-events:none;animation:fall linear forwards;z-index:9}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+footer{text-align:center;color:var(--mut);font-size:13px;margin-top:22px}
+@media(prefers-reduced-motion:reduce){.fall{display:none}.pb i{transition:none}}
+@media print{header,.btn,footer,.ps{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">🎓 Академія Олежика</div><div class="pb"><i id="bar"></i></div></header>
+<main id="app"></main>
+<footer>Усі права захищені. Олежик — тим більше.</footer>
+</div>
+<script>
+const PS='Дякую, що ти в мене є. З тобою завжди тепло й цікаво 💛';
+const NAME='Шановна Ксенія';
+const W=['Майже! Спробуй ще раз 🌷','Гарна спроба, але є варіант ще кращий 💛','Ще крок, і точно вийде ✨'];
+const M=[
+{e:'🍕',t:'Турбота про Олежика',l:'Олежик — добра й проста істота. Заряджається смачною їжею, увагою та теплим словом. Коли він каже «мені все одно, що їсти», насправді він хоче, щоб про нього трошки подбали.',qs:[
+{q:'Олежик каже: «Та мені все одно, що їсти». Що зробити?',o:['Повірити й обрати щось на свій смак','Обрати його улюблене й тихо зробити йому приємно','Питати «ну а все-таки?», поки не засне'],c:1,ok:'Саме так! Олежик у захваті від такої уваги 🍕'},
+{q:'Олежик трохи голодний, а до їжі ще двадцять хвилин. Що допоможе?',o:['Запропонувати щось смачненьке на перекус','Розповісти, чому треба снідати вчасно','Сказати «потерпи»'],c:0,ok:'Так! Маленький перекус творить дива 🍪'}]},
+{e:'🔍',t:'Розшифровка сигналів',l:'У Олежика своя мова. «Нормально» може означати від «чудово» до «мені б трохи тепла». Головне — уважно слухати й м’яко перепитувати.',qs:[
+{q:'Олежик каже «Та нормально», але виглядає задумливим. Що робити?',o:['Повірити й піти по своїх справах','М’яко перепитати, чи все добре','Мовчки образитися'],c:1,ok:'Правильно! Одне лагідне питання, і йому одразу легше 🤗'},
+{q:'Олежик відповів на довге повідомлення лише «ок». Що це, найімовірніше?',o:['Він чимось засмучений','Він зайнятий і напише детальніше пізніше','Він загадково мовчить'],c:1,ok:'Так! Розгорнуто він пише лише про їжу та ігри, але думає про тебе 😄'}]},
+{e:'⏰',t:'Тайм-менеджмент',l:'Час в Олежика тече по-особливому. «Ще 5 хвилин» — це не хвилини, а настрій і кількість ворогів на карті. Але він дуже старається не підвести тебе.',qs:[
+{q:'Олежик каже: «Буду через 5 хвилин». Де він насправді?',o:['Уже біля дверей з усмішкою','Ще збирається й шукає ключі','Уже вибирає для тебе квіти'],c:1,ok:'Саме так! Додай 15 хвилин і спокійно пий чай 🍵'},
+{q:'О 23:40 Олежик каже «Ще 5 хвилин» і дограє. Скільки це насправді?',o:['Рівно 5 хвилин','Приблизно 45, закладай запас','До самого ранку'],c:1,ok:'Так! Мудрий керівник завжди закладає запас ⏰'}]},
+{e:'💛',t:'Мотивація',l:'Найкраща мотивація для Олежика — тепле слово. Після щирого компліменту він працює на 300% краще (дані польових спостережень).',qs:[
+{q:'Що найбільше надихає Олежика?',o:['Щире «дякую» й усмішка','Довгий список справ','Мовчазний погляд'],c:0,ok:'Так! Настрій +200, готовність до подвигів +300 💪'},
+{q:'Олежик без причини приніс тобі каву чи щось смачне. Як закріпити таку поведінку?',o:['Тепло подякувати й усміхнутися','Нічого не казати','Одразу розповісти, як зробити ще краще'],c:0,ok:'Правильно! Позитивне підкріплення — основа навчання ☕'}]},
+{e:'🌧️',t:'Підтримка в непрості дні',l:'Іноді в Олежика поганий настрій або невдала катка. Тоді працюють лише тепло, чай і трохи терпіння.',qs:[
+{q:'Олежик програв у гру й засмутився. Що сказати?',o:['«Це ж просто гра»','«Нічого, наступного разу вийде. Хочеш чаю чи чогось смачного?»','«Ти все робив не так»'],c:1,ok:'Ідеально! Співчуття й смаколик лікують усе 🍿'},
+{q:'Олежик замислений і мовчить. Що допоможе?',o:['Влаштувати допит','Запропонувати прогулянку або морозиво','Теж мовчати'],c:1,ok:'Блискуче! Морозиво відновлює зв’язок без перезавантаження 🍦'}]}
+];
+const X={e:'📝',t:'Підсумковий іспит',l:'Останні питання. Увага: тут усі відповіді правильні, бо ти вже все вмієш.',qs:[
+{q:'Хто найкраще керує Олежиком?',o:['Ти','Тільки ти','Безперечно ти, і всі це знають'],c:-1,ok:'Вірно! Комісія в захваті 👏'},
+{q:'Чи легко з Олежиком?',o:['Легко, коли є піца','Легко, коли є добрий настрій','Особливо легко, коли ти поруч'],c:-1,ok:'Вірно! Так і є 💛'},
+{q:'Яку оцінку Олежик ставить цьому курсу?',o:['Відмінно','Дуже відмінно','12 з 10'],c:-1,ok:'Вірно! Це найвища оцінка в історії академії 🏆'}]};
+const app=document.getElementById('app'),bar=document.getElementById('bar');
+function boom(){const a=['🎉','💖','🍕','⭐','🎓','🥳'];for(let i=0;i<36;i++){const s=document.createElement('span');s.className='fall';s.textContent=a[i%a.length];s.style.left=Math.random()*96+'vw';s.style.animationDuration=(2.5+Math.random()*2.5)+'s';s.style.animationDelay=Math.random()*1.2+'s';document.body.append(s);setTimeout(()=>s.remove(),7000)}}
+const S=[];
+M.forEach((m,i)=>m.qs.forEach((q,j)=>S.push({...q,e:m.e,t:m.t,l:j?'':m.l,tag:'Модуль '+(i+1)+' з '+M.length})));
+X.qs.forEach((q,j)=>S.push({...q,e:X.e,t:X.t,l:j?'':X.l,tag:'Фінальний іспит'}));
+const T=S.length+1;
+let blob=null;
+function quiz(m,i){
+ app.innerHTML='<div class="card"><span class="tag">'+m.tag+', питання '+i+' із '+S.length+'</span><h2>'+m.e+' '+m.t+'</h2>'+(m.l?'<p>'+m.l+'</p>':'')+'<h3>'+m.q+'</h3><div id="o"></div><div id="f" class="fb"></div><button class="btn" id="nx" hidden>Далі</button></div>';
+ const o=document.getElementById('o'),f=document.getElementById('f'),nx=document.getElementById('nx');
+ m.o.forEach((t,k)=>{const b=document.createElement('button');b.className='opt';b.textContent=t;
+  b.onclick=()=>{const g=m.c<0||k==m.c;f.textContent=g?m.ok:W[k%W.length];f.className='fb '+(g?'ok':'no');b.classList.add(g?'ok':'no');
+   if(g){o.querySelectorAll('button').forEach(x=>x.disabled=true);nx.hidden=false;nx.focus()}};
+  o.append(b)});
+ nx.onclick=()=>go(i+1);
+}
+async function draw(){
+ try{await Promise.all([document.fonts.load('italic 600 70px "Playfair Display"'),document.fonts.load('700 30px Unbounded'),document.fonts.load('28px Nunito')])}catch(e){}
+ const dt=new Date().toLocaleDateString('uk-UA',{day:'numeric',month:'long',year:'numeric'});
+ const c=document.createElement('canvas');c.width=1200;c.height=850;const x=c.getContext('2d');
+ x.fillStyle='#fffaf0';x.fillRect(0,0,1200,850);
+ x.strokeStyle='#c39a3e';x.lineWidth=6;x.strokeRect(30,30,1140,790);x.lineWidth=2;x.strokeRect(48,48,1104,754);
+ x.textAlign='center';x.fillStyle='#9a7421';x.font='700 26px Unbounded,sans-serif';x.fillText('Академія Олежика',600,130);
+ x.fillStyle='#2a1c0a';x.font='700 64px Unbounded,sans-serif';x.fillText('Сертифікат',600,215);
+ x.fillStyle='#3a2a14';x.font='28px Nunito,sans-serif';x.fillText('про успішне проходження курсу',600,275);
+ x.font='700 38px Unbounded,sans-serif';x.fillText('«Управління Олежиком»',600,335);
+ x.font='28px Nunito,sans-serif';x.fillText('Цим засвідчується, що',600,400);
+ x.fillStyle='#b3234f';x.font='italic 600 72px "Playfair Display",Georgia,serif';x.fillText(NAME,600,490);
+ x.strokeStyle='#c39a3e';x.lineWidth=2;x.beginPath();x.moveTo(300,515);x.lineTo(900,515);x.stroke();
+ x.fillStyle='#3a2a14';x.font='28px Nunito,sans-serif';
+ ['склала всі модулі, здала підсумковий іспит із відзнакою','та отримала право керувати Олежиком з турботою й усмішкою.','Оцінка: 100 зі 100. Кваліфікація: фахівчиня з Олежика.'].forEach((t,i)=>x.fillText(t,600,575+i*40));
+ x.font='64px sans-serif';x.fillText('🏅',600,740);
+ x.font='24px Nunito,sans-serif';x.textAlign='left';x.fillText(dt,110,760);x.textAlign='right';x.fillText('Олежик, ректор',1090,760);
+ c.toBlob(b=>blob=b,'image/png');
+ return c.toDataURL('image/png');
+}
+function go(n){
+ bar.style.width=(n/T*100)+'%';window.scrollTo(0,0);
+ if(n==0)app.innerHTML='<div class="card c"><div class="big">🎓</div><h1>Курс «Управління Олежиком»</h1><p>Тепла й добра програма підвищення кваліфікації для однієї надзвичайно чудової студентки. П’ять модулів, підсумковий іспит і сертифікат на згадку.</p><button class="btn" onclick="go(1)">Почати навчання</button></div>';
+ else if(n<=S.length)quiz(S[n-1],n);
+ else{
+  app.innerHTML='<div class="c"><img id="ci" alt="Сертифікат" width="1200" height="850" style="width:100%;height:auto;border-radius:8px;box-shadow:0 14px 40px rgba(60,30,90,.25)"><p style="color:var(--mut);font-size:14px">Щоб зберегти на телефон, затисни зображення й обери «Зберегти»</p><button class="btn" id="dl" hidden>Завантажити сертифікат</button></div><div class="ps" id="ps"></div><div class="c"><button class="btn" onclick="go(0)">Пройти ще раз</button></div>';
+  document.getElementById('ps').textContent=PS;boom();
+  draw().then(u=>{document.getElementById('ci').src=u});
+  (async()=>{try{const d=await window.claude?.use('downloads');const b=document.getElementById('dl');if(!d)return;b.hidden=false;
+   b.onclick=async()=>{try{await d.save({filename:'sertyfikat-ksenia.png',data:blob})}catch(e){}}}catch(e){}})();
+ }
+}
+go(0);
+</script>
+</body>
+</html>
